@@ -1,0 +1,1 @@
+As now we have seen how to describe the UI with the VDOM & E²VDOM technologies, we need to build an email to send all this data to the client.
