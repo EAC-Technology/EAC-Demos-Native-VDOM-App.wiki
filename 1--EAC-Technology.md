@@ -12,16 +12,18 @@ The VDOM Plateform provide all these technologies and we will present it now.
 
 The VDOM Technology (Visual Dynamic Object Model) is a component oriented technology designed to abstract the User Interface from its technological implementation. The internal mechanism to represent this User Interface doesn’t need any metalanguage but to make it serializable and more convenient to describe the XML metalanguage is used called VDOM XML.
 
-    <CONTAINER name="simple_example" height="600" width="600" left="0">
-        <BUTTON name="hide_btn" text="Hide" zindex="0"/>
-        <CONTAINER name="form_container" height="337" width="479" left="65">
-            <BUTTON name="set_data" text="Set data" zindex="0"/>
-            <FORM name="form" top="65" height="106" width="334" meth="event">
-                <FORMPASSWORD name="passwd" top="32" width="130" left="113"/>
-                <FORMTEXT name="login" top="2" left="113"/>
-                <FORMBUTTON name="formbutton1" left="198" top="70" label="Login"/>
-                <TEXT name="txtlogin" top="7" value="Login:" width="91" align="right" left="22"/>
-                <TEXT name="txtpassword" top="39" value="Password:" width="91" align="right" left="22"/>
-           </FORM>
-       </CONTAINER>
-    </CONTAINER>
+```xml
+<CONTAINER name="simple_example" height="600" width="600" left="0">
+    <BUTTON name="hide_btn" text="Hide" zindex="0"/>
+    <CONTAINER name="form_container" height="337" width="479" left="65">
+        <BUTTON name="set_data" text="Set data" zindex="0"/>
+        <FORM name="form" top="65" height="106" width="334" meth="event">
+           <FORMPASSWORD name="passwd" top="32" width="130" left="113"/>
+           <FORMTEXT name="login" top="2" left="113"/>
+           <FORMBUTTON name="formbutton1" left="198" top="70" label="Login"/>
+           <TEXT name="txtlogin" top="7" value="Login:" width="91" align="right" left="22"/>
+           <TEXT name="txtpassword" top="39" value="Password:" width="91" align="right" left="22"/>
+       </FORM>
+   </CONTAINER>
+</CONTAINER>
+```
